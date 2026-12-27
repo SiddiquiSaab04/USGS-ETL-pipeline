@@ -10,6 +10,8 @@ def main() -> int:
     print("transformation")
     df = transform()
     print(df.head())
+    print(df.shape)
+
    
 
 if __name__ == "__main__":

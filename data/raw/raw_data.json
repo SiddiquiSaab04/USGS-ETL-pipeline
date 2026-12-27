@@ -1,14 +1,494 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated": 1798342830000,
+    "generated": 1798347150000,
     "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson",
     "title": "USGS All Earthquakes, Past Day",
     "status": 200,
     "api": "2.8.2",
-    "count": 195
+    "count": 200
   },
   "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 0.85,
+        "place": "6 km WNW of Cobb, CA",
+        "time": 1798346758390,
+        "updated": 1798346856197,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75484571",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75484571.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 11,
+        "net": "nc",
+        "code": "75484571",
+        "ids": ",nc75484571,",
+        "sources": ",nc,",
+        "types": ",nearby-cities,origin,phase-data,",
+        "nst": 10,
+        "dmin": 0.004056,
+        "rms": 0.02,
+        "gap": 82,
+        "magType": "md",
+        "type": "earthquake",
+        "title": "M 0.9 - 6 km WNW of Cobb, CA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.786163330078,
+          38.8359985351562,
+          1.75
+        ]
+      },
+      "id": "nc75484571"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 1.25,
+        "place": "2 km ENE of San Ramon, CA",
+        "time": 1798345346780,
+        "updated": 1798345445347,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75484566",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75484566.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 24,
+        "net": "nc",
+        "code": "75484566",
+        "ids": ",nc75484566,",
+        "sources": ",nc,",
+        "types": ",nearby-cities,origin,phase-data,",
+        "nst": 10,
+        "dmin": 0.01876,
+        "rms": 0.07,
+        "gap": 58,
+        "magType": "md",
+        "type": "earthquake",
+        "title": "M 1.3 - 2 km ENE of San Ramon, CA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.954498291016,
+          37.787166595459,
+          6.19000005722046
+        ]
+      },
+      "id": "nc75484566"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 1.74,
+        "place": "9 km NW of Pinnacles, CA",
+        "time": 1798344910700,
+        "updated": 1798345005334,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75484561",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75484561.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 47,
+        "net": "nc",
+        "code": "75484561",
+        "ids": ",nc75484561,",
+        "sources": ",nc,",
+        "types": ",nearby-cities,origin,phase-data,",
+        "nst": 16,
+        "dmin": 0.02859,
+        "rms": 0.11,
+        "gap": 145,
+        "magType": "md",
+        "type": "earthquake",
+        "title": "M 1.7 - 9 km NW of Pinnacles, CA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.198997497559,
+          36.5981674194336,
+          4.90999984741211
+        ]
+      },
+      "id": "nc75484561"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 0.5,
+        "place": "7 km NW of The Geysers, CA",
+        "time": 1798344812920,
+        "updated": 1798344910807,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75484556",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75484556.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 4,
+        "net": "nc",
+        "code": "75484556",
+        "ids": ",nc75484556,",
+        "sources": ",nc,",
+        "types": ",nearby-cities,origin,phase-data,",
+        "nst": 7,
+        "dmin": 0.003446,
+        "rms": 0.01,
+        "gap": 79,
+        "magType": "md",
+        "type": "earthquake",
+        "title": "M 0.5 - 7 km NW of The Geysers, CA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.809669494629,
+          38.826831817627,
+          1.47000002861023
+        ]
+      },
+      "id": "nc75484556"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 2.48,
+        "place": "3 km ENE of San Ramon, CA",
+        "time": 1798344462610,
+        "updated": 1798346539942,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75484541",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75484541.geojson",
+        "felt": 3,
+        "cdi": 2.2,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 95,
+        "net": "nc",
+        "code": "75484541",
+        "ids": ",nc75484541,",
+        "sources": ",nc,",
+        "types": ",dyfi,focal-mechanism,nearby-cities,origin,phase-data,scitech-link,",
+        "nst": 60,
+        "dmin": 0.01703,
+        "rms": 0.08,
+        "gap": 47,
+        "magType": "md",
+        "type": "earthquake",
+        "title": "M 2.5 - 3 km ENE of San Ramon, CA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.951332092285,
+          37.7916679382324,
+          8.27999973297119
+        ]
+      },
+      "id": "nc75484541"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 0.2,
+        "place": "8 km W of Cobb, CA",
+        "time": 1798344257750,
+        "updated": 1798344356284,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75484536",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75484536.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 1,
+        "net": "nc",
+        "code": "75484536",
+        "ids": ",nc75484536,",
+        "sources": ",nc,",
+        "types": ",nearby-cities,origin,phase-data,",
+        "nst": 7,
+        "dmin": 0.01223,
+        "rms": 0,
+        "gap": 111,
+        "magType": "md",
+        "type": "earthquake",
+        "title": "M 0.2 - 8 km W of Cobb, CA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.81566619873,
+          38.8348350524902,
+          1.73000001907349
+        ]
+      },
+      "id": "nc75484536"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 5.4,
+        "place": "124 km WNW of Ambon, Indonesia",
+        "time": 1798344188377,
+        "updated": 1798345600516,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8rs",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u8rs.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": 5.254,
+        "alert": "green",
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 449,
+        "net": "us",
+        "code": "7000u8rs",
+        "ids": ",us7000u8rs,",
+        "sources": ",us,",
+        "types": ",ground-failure,losspager,origin,phase-data,shakemap,",
+        "nst": 52,
+        "dmin": 7.689,
+        "rms": 1.05,
+        "gap": 58,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 5.4 - 124 km WNW of Ambon, Indonesia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          127.2231,
+          -3.1129,
+          10
+        ]
+      },
+      "id": "us7000u8rs"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 1.2,
+        "place": "33 km W of Tyonek, Alaska",
+        "time": 1798344106848,
+        "updated": 1798344201920,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zpfyfy",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026zpfyfy.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 22,
+        "net": "ak",
+        "code": "a2026zpfyfy",
+        "ids": ",aka2026zpfyfy,",
+        "sources": ",ak,",
+        "types": ",origin,phase-data,",
+        "nst": 9,
+        "dmin": 0.2,
+        "rms": 0.8,
+        "gap": 248,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 1.2 - 33 km W of Tyonek, Alaska"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -151.745,
+          61.02,
+          175.8
+        ]
+      },
+      "id": "aka2026zpfyfy"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 2.16,
+        "place": "3 km NE of San Ramon, CA",
+        "time": 1798344036500,
+        "updated": 1798345343798,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75484531",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75484531.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 72,
+        "net": "nc",
+        "code": "75484531",
+        "ids": ",nc75484531,",
+        "sources": ",nc,",
+        "types": ",focal-mechanism,nearby-cities,origin,phase-data,scitech-link,",
+        "nst": 28,
+        "dmin": 0.01843,
+        "rms": 0.06,
+        "gap": 59,
+        "magType": "md",
+        "type": "earthquake",
+        "title": "M 2.2 - 3 km NE of San Ramon, CA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.951499938965,
+          37.7949981689453,
+          8.01000022888184
+        ]
+      },
+      "id": "nc75484531"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 1.7,
+        "place": "10 km NNW of Laytonville, CA",
+        "time": 1798343822580,
+        "updated": 1798343920929,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75484526",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75484526.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 44,
+        "net": "nc",
+        "code": "75484526",
+        "ids": ",nc75484526,",
+        "sources": ",nc,",
+        "types": ",nearby-cities,origin,phase-data,",
+        "nst": 8,
+        "dmin": 0.04951,
+        "rms": 0.02,
+        "gap": 105,
+        "magType": "md",
+        "type": "earthquake",
+        "title": "M 1.7 - 10 km NNW of Laytonville, CA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.526336669922,
+          39.7731666564941,
+          7.71999979019165
+        ]
+      },
+      "id": "nc75484526"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 0.95,
+        "place": "15 km ENE of Borrego Springs, CA",
+        "time": 1798343749300,
+        "updated": 1798343948947,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41380935",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/ci41380935.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 14,
+        "net": "ci",
+        "code": "41380935",
+        "ids": ",ci41380935,",
+        "sources": ",ci,",
+        "types": ",nearby-cities,origin,phase-data,",
+        "nst": 57,
+        "dmin": 0.102,
+        "rms": 0.18,
+        "gap": 28,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 1.0 - 15 km ENE of Borrego Springs, CA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.21483,
+          33.2895,
+          10.9
+        ]
+      },
+      "id": "ci41380935"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 0.65,
+        "place": "2 km SE of Cabazon, CA",
+        "time": 1798342704300,
+        "updated": 1798342907910,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41380927",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/ci41380927.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 6,
+        "net": "ci",
+        "code": "41380927",
+        "ids": ",ci41380927,",
+        "sources": ",ci,",
+        "types": ",nearby-cities,origin,phase-data,",
+        "nst": 27,
+        "dmin": 0.0762,
+        "rms": 0.16,
+        "gap": 50,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 0.7 - 2 km SE of Cabazon, CA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.775,
+          33.90767,
+          15.42
+        ]
+      },
+      "id": "ci41380927"
+    },
     {
       "type": "Feature",
       "properties": {
@@ -48,6 +528,46 @@
         ]
       },
       "id": "aka2026zpfajn"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.7,
+        "place": "30 km SE of Camiña, Chile",
+        "time": 1798342102772,
+        "updated": 1798346798899,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8rj",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u8rj.geojson",
+        "felt": 1,
+        "cdi": 2,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 340,
+        "net": "us",
+        "code": "7000u8rj",
+        "ids": ",us7000u8rj,",
+        "sources": ",us,",
+        "types": ",dyfi,origin,phase-data,",
+        "nst": 40,
+        "dmin": 0.667,
+        "rms": 1.16,
+        "gap": 86,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.7 - 30 km SE of Camiña, Chile"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -69.1896,
+          -19.471,
+          112.964
+        ]
+      },
+      "id": "us7000u8rj"
     },
     {
       "type": "Feature",
@@ -92,10 +612,10 @@
     {
       "type": "Feature",
       "properties": {
-        "mag": 2.75999999,
-        "place": "51 km WNW of Queets, Washington",
-        "time": 1798341724690,
-        "updated": 1798341896570,
+        "mag": 2.76,
+        "place": "53 km WNW of Queets, Washington",
+        "time": 1798341725120,
+        "updated": 1798343197750,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/uw714153511",
         "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/uw714153511.geojson",
@@ -103,7 +623,7 @@
         "cdi": null,
         "mmi": null,
         "alert": null,
-        "status": "automatic",
+        "status": "reviewed",
         "tsunami": 0,
         "sig": 117,
         "net": "uw",
@@ -111,20 +631,20 @@
         "ids": ",uw714153511,",
         "sources": ",uw,",
         "types": ",origin,phase-data,",
-        "nst": 27,
-        "dmin": 0.6347,
-        "rms": 0.560000002,
-        "gap": 204,
-        "magType": "md",
+        "nst": 10,
+        "dmin": 0.4145,
+        "rms": 0.27,
+        "gap": 281,
+        "magType": "ml",
         "type": "earthquake",
-        "title": "M 2.8 - 51 km WNW of Queets, Washington"
+        "title": "M 2.8 - 53 km WNW of Queets, Washington"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -124.993499755859,
-          47.6578330993652,
-          31.0699996948242
+          -125.018666666667,
+          47.6558333333333,
+          28.56
         ]
       },
       "id": "uw714153511"
@@ -892,6 +1412,46 @@
     {
       "type": "Feature",
       "properties": {
+        "mag": 4.4,
+        "place": "40 km NNW of Dededo Village, Guam",
+        "time": 1798331340212,
+        "updated": 1798346016040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8qy",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u8qy.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 298,
+        "net": "us",
+        "code": "7000u8qy",
+        "ids": ",us7000u8qy,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 27,
+        "dmin": 1.71,
+        "rms": 0.63,
+        "gap": 119,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.4 - 40 km NNW of Dededo Village, Guam"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.7242,
+          13.8629,
+          188.045
+        ]
+      },
+      "id": "us7000u8qy"
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "mag": 2.53,
         "place": "16 km NNE of Hatillo, Puerto Rico",
         "time": 1798331091400,
@@ -1375,7 +1935,7 @@
         "mag": 2.6,
         "place": "74 km W of Salamatof, Alaska",
         "time": 1798325208217,
-        "updated": 1798325402313,
+        "updated": 1798344439040,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zovldg",
         "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026zovldg.geojson",
@@ -1388,8 +1948,8 @@
         "sig": 104,
         "net": "ak",
         "code": "a2026zovldg",
-        "ids": ",aka2026zovldg,",
-        "sources": ",ak,",
+        "ids": ",us7000u8qj,aka2026zovldg,",
+        "sources": ",us,ak,",
         "types": ",origin,phase-data,",
         "nst": 108,
         "dmin": 0,
@@ -1568,6 +2128,46 @@
         ]
       },
       "id": "aka2026zouysi"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.6,
+        "place": "250 km E of Kuril’sk, Russia",
+        "time": 1798324290477,
+        "updated": 1798343117040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8qf",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u8qf.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 326,
+        "net": "us",
+        "code": "7000u8qf",
+        "ids": ",us7000u8qf,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 41,
+        "dmin": 6.054,
+        "rms": 0.59,
+        "gap": 154,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.6 - 250 km E of Kuril’sk, Russia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.0622,
+          45.1512,
+          10
+        ]
+      },
+      "id": "us7000u8qf"
     },
     {
       "type": "Feature",
@@ -5015,11 +5615,11 @@
         "mag": 3.67,
         "place": "2 km SSE of Ridgely, Tennessee",
         "time": 1798279851190,
-        "updated": 1798342391118,
+        "updated": 1798344848379,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nm60629736",
         "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nm60629736.geojson",
-        "felt": 268,
+        "felt": 269,
         "cdi": 4.5,
         "mmi": 4.833,
         "alert": null,
@@ -7408,406 +8008,6 @@
         ]
       },
       "id": "nc75484256"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 1.9,
-        "place": "64 km NNE of Petersville, Alaska",
-        "time": 1798260731992,
-        "updated": 1798261846624,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026znlpjy",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026znlpjy.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 56,
-        "net": "ak",
-        "code": "a2026znlpjy",
-        "ids": ",aka2026znlpjy,",
-        "sources": ",ak,",
-        "types": ",origin,phase-data,",
-        "nst": 21,
-        "dmin": 0.6,
-        "rms": 0.3,
-        "gap": 65,
-        "magType": "ml",
-        "type": "earthquake",
-        "title": "M 1.9 - 64 km NNE of Petersville, Alaska"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -150.428,
-          63.053,
-          108.2
-        ]
-      },
-      "id": "aka2026znlpjy"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 0.57,
-        "place": "9 km SSW of Idyllwild, CA",
-        "time": 1798259954740,
-        "updated": 1798302843827,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41380519",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/ci41380519.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 5,
-        "net": "ci",
-        "code": "41380519",
-        "ids": ",ci41380519,",
-        "sources": ",ci,",
-        "types": ",nearby-cities,origin,phase-data,",
-        "nst": 18,
-        "dmin": 0.05577,
-        "rms": 0.12,
-        "gap": 66,
-        "magType": "ml",
-        "type": "earthquake",
-        "title": "M 0.6 - 9 km SSW of Idyllwild, CA"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -116.75467,
-          33.66667,
-          13.58
-        ]
-      },
-      "id": "ci41380519"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 2.4,
-        "place": "10 km SE of Womens Bay, Alaska",
-        "time": 1798259628242,
-        "updated": 1798260564245,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026znkyur",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026znkyur.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 89,
-        "net": "ak",
-        "code": "a2026znkyur",
-        "ids": ",aka2026znkyur,",
-        "sources": ",ak,",
-        "types": ",origin,phase-data,",
-        "nst": 23,
-        "dmin": 0.2,
-        "rms": 0.4,
-        "gap": 202,
-        "magType": "ml",
-        "type": "earthquake",
-        "title": "M 2.4 - 10 km SE of Womens Bay, Alaska"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -152.571,
-          57.606,
-          30.9
-        ]
-      },
-      "id": "aka2026znkyur"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 1.7,
-        "place": "12 km W of Susitna, Alaska",
-        "time": 1798258135384,
-        "updated": 1798259178775,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026znkdvm",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026znkdvm.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 44,
-        "net": "ak",
-        "code": "a2026znkdvm",
-        "ids": ",aka2026znkdvm,",
-        "sources": ",ak,",
-        "types": ",origin,phase-data,",
-        "nst": 12,
-        "dmin": 0.1,
-        "rms": 0.4,
-        "gap": 112,
-        "magType": "ml",
-        "type": "earthquake",
-        "title": "M 1.7 - 12 km W of Susitna, Alaska"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -150.753,
-          61.524,
-          69.4
-        ]
-      },
-      "id": "aka2026znkdvm"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 1.8,
-        "place": "36 km SSW of Dry Creek, Alaska",
-        "time": 1798257803213,
-        "updated": 1798258164758,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026znjzbe",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026znjzbe.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 50,
-        "net": "ak",
-        "code": "a2026znjzbe",
-        "ids": ",aka2026znjzbe,",
-        "sources": ",ak,",
-        "types": ",origin,phase-data,",
-        "nst": 17,
-        "dmin": 0.4,
-        "rms": 0.9,
-        "gap": 58,
-        "magType": "ml",
-        "type": "earthquake",
-        "title": "M 1.8 - 36 km SSW of Dry Creek, Alaska"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -144.98,
-          63.353,
-          10
-        ]
-      },
-      "id": "aka2026znjzbe"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 2.01,
-        "place": "7 km E of Yucaipa, CA",
-        "time": 1798257800650,
-        "updated": 1798305544050,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41380511",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/ci41380511.geojson",
-        "felt": 1,
-        "cdi": 0,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 62,
-        "net": "ci",
-        "code": "41380511",
-        "ids": ",ci41380511,",
-        "sources": ",ci,",
-        "types": ",dyfi,focal-mechanism,nearby-cities,origin,phase-data,scitech-link,",
-        "nst": 97,
-        "dmin": 0.06002,
-        "rms": 0.13,
-        "gap": 21,
-        "magType": "ml",
-        "type": "earthquake",
-        "title": "M 2.0 - 7 km E of Yucaipa, CA"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -116.96317,
-          34.03783,
-          11.92
-        ]
-      },
-      "id": "ci41380511"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 2.4,
-        "place": "88 km S of Akutan, Alaska",
-        "time": 1798257412735,
-        "updated": 1798258080693,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026znjthx",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026znjthx.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 89,
-        "net": "ak",
-        "code": "a2026znjthx",
-        "ids": ",aka2026znjthx,",
-        "sources": ",ak,",
-        "types": ",origin,phase-data,",
-        "nst": 14,
-        "dmin": 0.8,
-        "rms": 0.3,
-        "gap": 307,
-        "magType": "ml",
-        "type": "earthquake",
-        "title": "M 2.4 - 88 km S of Akutan, Alaska"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -165.513,
-          53.35,
-          21.7
-        ]
-      },
-      "id": "aka2026znjthx"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 2,
-        "place": "30 km SW of Cooper Landing, Alaska",
-        "time": 1798257237454,
-        "updated": 1798258002012,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026znjqwt",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026znjqwt.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 62,
-        "net": "ak",
-        "code": "a2026znjqwt",
-        "ids": ",aka2026znjqwt,",
-        "sources": ",ak,",
-        "types": ",origin,phase-data,",
-        "nst": 26,
-        "dmin": 0.2,
-        "rms": 0.5,
-        "gap": 82,
-        "magType": "ml",
-        "type": "earthquake",
-        "title": "M 2.0 - 30 km SW of Cooper Landing, Alaska"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -150.287,
-          60.336,
-          45
-        ]
-      },
-      "id": "aka2026znjqwt"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 4.2,
-        "place": "50 km NNW of Yonakuni, Japan",
-        "time": 1798256809548,
-        "updated": 1798259268040,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8le",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u8le.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 271,
-        "net": "us",
-        "code": "7000u8le",
-        "ids": ",us7000u8le,",
-        "sources": ",us,",
-        "types": ",origin,phase-data,",
-        "nst": 21,
-        "dmin": 0.461,
-        "rms": 0.68,
-        "gap": 81,
-        "magType": "mb",
-        "type": "earthquake",
-        "title": "M 4.2 - 50 km NNW of Yonakuni, Japan"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          122.7819,
-          24.8803,
-          136.391
-        ]
-      },
-      "id": "us7000u8le"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 1.12,
-        "place": "3 km ESE of Loma Linda, CA",
-        "time": 1798256744150,
-        "updated": 1798305539990,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41380503",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/ci41380503.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 19,
-        "net": "ci",
-        "code": "41380503",
-        "ids": ",ci41380503,",
-        "sources": ",ci,",
-        "types": ",focal-mechanism,nearby-cities,origin,phase-data,",
-        "nst": 64,
-        "dmin": 0.0775,
-        "rms": 0.15,
-        "gap": 37,
-        "magType": "ml",
-        "type": "earthquake",
-        "title": "M 1.1 - 3 km ESE of Loma Linda, CA"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.23183,
-          34.04033,
-          13.7
-        ]
-      },
-      "id": "ci41380503"
     }
   ],
   "bbox": [
