@@ -8,7 +8,7 @@ def fetch_data(url: str, timeout: float = 5.0) -> dict | None:
         response = requests.get(url, timeout=timeout)
         response.raise_for_status()
         data =  response.json()
-        print(data["features"])
+        # print(data["features"])
         # saving raw data
         with open("data/raw/raw_data.json", "w", encoding="utf-8") as f:
          json.dump(data, f, indent=2, ensure_ascii=False)

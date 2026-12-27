@@ -1,14 +1,134 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated": 1798341510000,
+    "generated": 1798342830000,
     "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson",
     "title": "USGS All Earthquakes, Past Day",
     "status": 200,
     "api": "2.8.2",
-    "count": 194
+    "count": 195
   },
   "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 2.1,
+        "place": "10 km N of Minto, Alaska",
+        "time": 1798342455553,
+        "updated": 1798342582767,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zpfajn",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026zpfajn.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 68,
+        "net": "ak",
+        "code": "a2026zpfajn",
+        "ids": ",aka2026zpfajn,",
+        "sources": ",ak,",
+        "types": ",origin,phase-data,",
+        "nst": 21,
+        "dmin": 0.5,
+        "rms": 0.6,
+        "gap": 92,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 2.1 - 10 km N of Minto, Alaska"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -149.366,
+          65.243,
+          16.3
+        ]
+      },
+      "id": "aka2026zpfajn"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 1.95,
+        "place": "8 km NW of The Geysers, CA",
+        "time": 1798341808760,
+        "updated": 1798342403730,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75484516",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75484516.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 58,
+        "net": "nc",
+        "code": "75484516",
+        "ids": ",nc75484516,",
+        "sources": ",nc,",
+        "types": ",focal-mechanism,nearby-cities,origin,phase-data,",
+        "nst": 33,
+        "dmin": 0.008418,
+        "rms": 0.02,
+        "gap": 65,
+        "magType": "md",
+        "type": "earthquake",
+        "title": "M 2.0 - 8 km NW of The Geysers, CA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.812164306641,
+          38.8316650390625,
+          2.14000010490417
+        ]
+      },
+      "id": "nc75484516"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 2.75999999,
+        "place": "51 km WNW of Queets, Washington",
+        "time": 1798341724690,
+        "updated": 1798341896570,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/uw714153511",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/uw714153511.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 117,
+        "net": "uw",
+        "code": "714153511",
+        "ids": ",uw714153511,",
+        "sources": ",uw,",
+        "types": ",origin,phase-data,",
+        "nst": 27,
+        "dmin": 0.6347,
+        "rms": 0.560000002,
+        "gap": 204,
+        "magType": "md",
+        "type": "earthquake",
+        "title": "M 2.8 - 51 km WNW of Queets, Washington"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -124.993499755859,
+          47.6578330993652,
+          31.0699996948242
+        ]
+      },
+      "id": "uw714153511"
+    },
     {
       "type": "Feature",
       "properties": {
@@ -255,12 +375,12 @@
         "mag": 5.1,
         "place": "115 km E of Sarangani, Philippines",
         "time": 1798338634799,
-        "updated": 1798339532040,
+        "updated": 1798342601718,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8ra",
         "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u8ra.geojson",
-        "felt": null,
-        "cdi": null,
+        "felt": 1,
+        "cdi": 2.9,
         "mmi": null,
         "alert": null,
         "status": "reviewed",
@@ -270,7 +390,7 @@
         "code": "7000u8ra",
         "ids": ",us7000u8ra,",
         "sources": ",us,",
-        "types": ",origin,phase-data,",
+        "types": ",dyfi,origin,phase-data,",
         "nst": 62,
         "dmin": 1.96,
         "rms": 1.04,
@@ -4895,17 +5015,17 @@
         "mag": 3.67,
         "place": "2 km SSE of Ridgely, Tennessee",
         "time": 1798279851190,
-        "updated": 1798339867635,
+        "updated": 1798342391118,
         "tz": null,
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nm60629736",
         "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nm60629736.geojson",
-        "felt": 264,
+        "felt": 268,
         "cdi": 4.5,
         "mmi": 4.833,
         "alert": null,
         "status": "reviewed",
         "tsunami": 0,
-        "sig": 326,
+        "sig": 328,
         "net": "nm",
         "code": "60629736",
         "ids": ",nm60629736,us7000u8mx,",
@@ -7688,86 +7808,6 @@
         ]
       },
       "id": "ci41380503"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 0.83,
-        "place": "8 km NW of The Geysers, CA",
-        "time": 1798256316220,
-        "updated": 1798256413463,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75484246",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75484246.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "automatic",
-        "tsunami": 0,
-        "sig": 11,
-        "net": "nc",
-        "code": "75484246",
-        "ids": ",nc75484246,",
-        "sources": ",nc,",
-        "types": ",nearby-cities,origin,phase-data,",
-        "nst": 13,
-        "dmin": 0.01037,
-        "rms": 0.01,
-        "gap": 129,
-        "magType": "md",
-        "type": "earthquake",
-        "title": "M 0.8 - 8 km NW of The Geysers, CA"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -122.8193359375,
-          38.8308334350586,
-          1.91999995708466
-        ]
-      },
-      "id": "nc75484246"
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "mag": 2.4,
-        "place": "42 km S of False Pass, Alaska",
-        "time": 1798255904845,
-        "updated": 1798257955890,
-        "tz": null,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026znixqd",
-        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026znixqd.geojson",
-        "felt": null,
-        "cdi": null,
-        "mmi": null,
-        "alert": null,
-        "status": "reviewed",
-        "tsunami": 0,
-        "sig": 89,
-        "net": "ak",
-        "code": "a2026znixqd",
-        "ids": ",aka2026znixqd,",
-        "sources": ",ak,",
-        "types": ",origin,phase-data,",
-        "nst": 18,
-        "dmin": 0.3,
-        "rms": 0.3,
-        "gap": 206,
-        "magType": "ml",
-        "type": "earthquake",
-        "title": "M 2.4 - 42 km S of False Pass, Alaska"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -163.288,
-          54.475,
-          5.5
-        ]
-      },
-      "id": "aka2026znixqd"
     }
   ],
   "bbox": [
