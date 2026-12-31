@@ -4,6 +4,7 @@ from src.extraction.fetch_data import fetch_data, url
 from src.transformation.transform_data import transform
 from src.validators.validate_data import validate
 from src.sql.create_table import create_table_fn
+from src.loading.load_data import load_data
 
 
 def main() -> int:
@@ -13,8 +14,9 @@ def main() -> int:
     df = transform()
     # print(df.head())
     # print(df.shape)
-    validate(df)
+    valid, rejected = validate(df)
     create_table_fn()
+    load_data(valid, rejected)
 
 
    
